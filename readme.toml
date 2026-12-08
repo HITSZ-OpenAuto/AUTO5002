@@ -8,7 +8,7 @@ repo_type = "normal"
 name = "吴爱国"
 
 [[lecturers.items.reviews]]
-content = "授课风格：见[自动控制理论B](https://hoa.moe/docs/junior-spring/auto3001b/)课程页面。"
+content = "授课风格：见[自动控制理论B](https://hoa.moe/docs/auto3001b/)课程页面。"
 author = { name = "", link = "", date = "" }
 
 [[lecturers.items.reviews]]
